@@ -1,4 +1,4 @@
-# proficientpro — AI Quality Intelligence for Construction
+# Punch-IQ — AI Quality Intelligence for Construction
 
 An AI-powered full-stack application that automatically converts construction photos into structured punch list items. Upload a photo, and the AI detects defects, categorizes them, assigns severity, and stores everything in MongoDB.
 
