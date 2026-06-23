@@ -1,4 +1,4 @@
-# Punch-IQ — AI Quality Intelligence for Construction
+# PunchIQ — AI Quality Intelligence for Construction
 
 An AI-powered full-stack application that automatically converts construction photos into structured punch list items. Upload a photo, and the AI detects defects, categorizes them, assigns severity, and stores everything in MongoDB.
 
@@ -52,7 +52,7 @@ An AI-powered full-stack application that automatically converts construction ph
 ### 1. Clone & Setup Environment
 
 ```bash
-cd proficientpro/backend
+cd punchIQ/backend
 cp .env.example .env
 ```
 
@@ -67,7 +67,7 @@ DATABASE_NAME=proficientpro
 
 ```bash
 cd backend
-pip install -r requirements.txt
+pip install -r requirement.txt
 uvicorn main:app --reload --port 8000
 ```
 
