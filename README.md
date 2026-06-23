@@ -2,7 +2,7 @@
 
 An AI-powered full-stack application that automatically converts construction photos into structured punch list items. Upload a photo, and the AI detects defects, categorizes them, assigns severity, and stores everything in MongoDB.
 
-![proficientpro](https://img.shields.io/badge/AI-Powered-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green) ![React](https://img.shields.io/badge/React-18-blue) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
+![punchIQ](https://img.shields.io/badge/AI-Powered-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green) ![React](https://img.shields.io/badge/React-18-blue) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
 
 ---
 
@@ -172,13 +172,13 @@ The AI prompt is tuned for construction QA with severity guidelines:
 ## Project Structure
 
 ```
-proficientpro/
+punchIQ/
 ├── backend/
 │   ├── main.py            # FastAPI app, all endpoints
 │   ├── database.py        # MongoDB connection (Motor async)
 │   ├── models.py          # Pydantic schemas
 │   ├── ai_service.py      # Groq Vision integration (Llama 4 Scout)
-│   ├── requirements.txt
+│   ├── requirement.txt
 │   ├── Dockerfile
 │   └── .env
 ├── frontend/
